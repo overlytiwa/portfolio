@@ -5,5 +5,5 @@ const researchCards: GalleryItem[] = [
 ];
 
 export function ResearchGallery() {
-  return <CardGallery items={researchCards} heading="Research — Ogundiji Tiwalope" label="Research papers — drag or use arrow keys" />;
+  return <CardGallery items={researchCards} heading="Research: Ogundiji Tiwalope" label="Research papers: drag or use arrow keys" />;
 }

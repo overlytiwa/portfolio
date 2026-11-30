@@ -121,5 +121,5 @@ export function CardGallery({ items, heading, label, className = '' }: { items: 
 const projectCards: GalleryItem[] = projects.map(project => ({ href: `/work/${project.slug}`, title: project.title, coverImage: project.coverImage, tone: project.tone }));
 
 export function Work() {
-  return <CardGallery items={projectCards} heading={`${profile.name} — ${profile.role} / ${profile.brand}`} label="Projects — drag or use arrow keys" />;
+  return <CardGallery items={projectCards} heading={`${profile.name}: ${profile.role} / ${profile.brand}`} label="Projects: drag or use arrow keys" />;
 }

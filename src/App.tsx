@@ -1,3 +1,4 @@
+import pageTitles from './page-titles.json';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import { flushSync } from 'react-dom';
 import { NavigationContext, RouteLink } from './navigation';
@@ -232,7 +233,7 @@ export default function App() {
     window.addEventListener('blur', blur);
     return () => { node.removeEventListener('wheel', wheel); window.removeEventListener('blur', blur); };
   }, [menuOpen]);
-  useEffect(() => { document.title = sideQuestForPath(path) ? `${sideQuestForPath(path)!.title} — Side Quests / Overly` : path === sideQuestsPath ? 'Side Quests — Ogundiji Tiwalope / Overly' : isResearchArticle(path) ? 'Anecdote — Research 001 / Overly' : path === researchPath ? 'Research — Ogundiji Tiwalope / Overly' : path === '/about' ? 'About — Ogundiji Tiwalope / Overly' : isProject(path) ? `${projects.find(p => path.endsWith(p.slug))!.title} — Overly` : 'Overly — Ogundiji Tiwalope'; }, [path]);
+  useEffect(() => { document.title = (pageTitles as Record<string, string>)[path] ?? 'Tiwa'; }, [path]);
   function moveMenu(event: PointerEvent) {
     if (!gesture.current.down || runtime.current.busy || event.pointerId !== gesture.current.pointerId) return;
     const delta = event.clientX - gesture.current.x;

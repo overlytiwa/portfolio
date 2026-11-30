@@ -12,7 +12,7 @@ const screenshot = '/side-quests/s-remote/preview.png';
 const quests: GalleryItem[] = sideQuestPages.map(quest => ({ href: quest.path, title: quest.title, coverImage: quest.cover }));
 
 export function SideQuests() {
-  return <CardGallery items={quests} heading="Side Quests — small experiments by Tiwalope" label="Side Quests" className="side-quests-gallery" />;
+  return <CardGallery items={quests} heading="Side Quests: small experiments by Tiwalope" label="Side Quests" className="side-quests-gallery" />;
 }
 
 export function SRemoteProject() {

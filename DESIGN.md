@@ -26,3 +26,5 @@ Apply these owner-provided rules to new work and requested updates. A later expl
 Use real icons from an online icon provider, rather than emoji or text characters as icons.
 
 For S-Remote, use a simple typographic cover. The supplied application screenshot belongs inside the project description. Do not use an AI-generated scene as its cover.
+
+Use one word for browser page titles. The homepage title is Tiwa. Do not use em dashes in website copy or communication.

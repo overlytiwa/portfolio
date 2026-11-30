@@ -31,7 +31,7 @@ export function LasgidiCaseStudy({ website }: { website: string }) {
       <div className="lasgidi-preview-stage" data-lenis-prevent>
         <div className="lasgidi-browser" data-device={device}>
           <div className="lasgidi-browser-bar"><span className="lasgidi-browser-dots" aria-hidden="true"><i /><i /><i /></span><span>lasgidi-blush.vercel.app</span><span className="lasgidi-live-label">Live</span></div>
-          <iframe id="lasgidi-live-frame" src={website} title="Lasgidi live website — explore Lagos" loading="lazy" allow="autoplay; fullscreen" allowFullScreen sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox" referrerPolicy="strict-origin-when-cross-origin" />
+          <iframe id="lasgidi-live-frame" src={website} title="Lasgidi live website: explore Lagos" loading="lazy" allow="autoplay; fullscreen" allowFullScreen sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox" referrerPolicy="strict-origin-when-cross-origin" />
         </div>
       </div>
       <p className="case-preview-note">Scroll inside the preview to explore. <a href={website} target="_blank" rel="noopener noreferrer">Open the full website <Arrow /></a></p>

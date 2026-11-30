@@ -13,7 +13,7 @@ export function Wordmark({ className = '' }: { className?: string }) {
 
 export function ImageSlot({ src, label, tone = 'sand', className = '', eager = false }: { src?: string; label: string; tone?: string; className?: string; eager?: boolean }) {
   return <div className={`image-slot image-slot--${tone} ${className}`}>
-    {src ? <img src={src} alt={label} loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <span className="sr-only">{label} — image to be added</span>}
+    {src ? <img src={src} alt={label} loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <span className="sr-only">{label}: image to be added</span>}
   </div>;
 }
 
@@ -33,8 +33,8 @@ function Clock() {
 
 export function Header({ menuOpen, onMenu, onContact }: { menuOpen: boolean; onMenu: () => void; onContact: () => void }) {
   return <header className="site-header">
-    <RouteLink href="/" className="identity" aria-label="Ogundiji Tiwalope — home"><span>{profile.firstLine}</span><span>{profile.secondLine}</span></RouteLink>
-    <RouteLink href="/" className="header-wordmark" aria-label="Twa — home"><Wordmark /></RouteLink>
+    <RouteLink href="/" className="identity" aria-label="Ogundiji Tiwalope: home"><span>{profile.firstLine}</span><span>{profile.secondLine}</span></RouteLink>
+    <RouteLink href="/" className="header-wordmark" aria-label="Twa: home"><Wordmark /></RouteLink>
     <nav className="header-navigation" aria-label="Main navigation">
       <button className="text-control roll-link" onClick={onMenu} aria-expanded={menuOpen} aria-controls="site-menu"><span>Menu</span><span aria-hidden="true">Menu</span></button>
       <button className="text-control roll-link" onClick={onContact} aria-haspopup="dialog"><span>Contact</span><span aria-hidden="true">Contact</span></button>
