@@ -29,12 +29,14 @@ export interface Project {
   coverImage: string;
   images: [string, string];
   tone: 'sand' | 'stone' | 'sage';
-  caseStudy?: 'adune-home' | 'miolad-hotels' | 'lasgidi' | 'disc-archive' | 'polaroid' | 'listening-shelf' | 'derazee';
+  caseStudy?: 'adune-home' | 'miolad-hotels' | 'lasgidi' | 'disc-archive' | 'polaroid' | 'listening-shelf' | 'derazee' | 'overly' | 'sourcefield';
   websiteUrl?: string;
   previewAnchor?: string;
 }
 
 export const projects: Project[] = [
+  { slug: 'overly', title: 'Overly', category: 'Product design / Web development', year: '2026', description: 'Short links and their activity, together. A product website and workspace that connect everyday link management with clearly defined traffic reporting.', coverImage: '/projects/overly/cover.svg', images: ['', ''], tone: 'sand', caseStudy: 'overly', websiteUrl: 'https://overly.cc/', previewAnchor: 'overly-preview' },
+  { slug: 'sourcefield', title: 'Sourcefield', category: 'Product website / Interactive development', year: '2026', description: 'A new way into the code you already have. A product website that introduces Sourcefield through a live code map, practical documentation and platform-specific downloads.', coverImage: '/projects/sourcefield/cover.svg', images: ['', ''], tone: 'stone', caseStudy: 'sourcefield', websiteUrl: 'https://sourcefield-web.vercel.app/', previewAnchor: 'sourcefield-preview' },
   { slug: 'derazee', title: 'Derazee', category: 'Web design / Front-end development', year: '2026', description: 'A digital home for Derazee Development Initiative, an Osogbo nonprofit supporting children, widows and older people. Clear program information and simple ways to donate, volunteer and get in touch.', coverImage: '/projects/derazee/osogbo-portrait.webp', images: ['', ''], tone: 'sage', caseStudy: 'derazee', websiteUrl: 'https://www.derazee.com.ng/', previewAnchor: 'derazee-preview' },
   { slug: 'lasgidi', title: 'Lasgidi', category: 'Web design / Front-end development', year: '2026', description: 'An immersive portrait of Lagos. A digital city guide that brings together the coastline, culture and architecture of a place always in motion.', coverImage: '/projects/lasgidi/lagos-marina.jpg', images: ['', ''], tone: 'stone', caseStudy: 'lasgidi', websiteUrl: 'https://lasgidi-blush.vercel.app/', previewAnchor: 'lasgidi-preview' },
   { slug: 'disc-archive', title: 'The Disc Archive', category: 'Creative development / 3D web', year: '2026', description: 'An independent discography experience that turns seventeen Kanye West releases into a tactile collection of three-dimensional CDs, with album stories just beyond the surface.', coverImage: '/projects/disc-archive/cover.svg', images: ['', ''], tone: 'sand', caseStudy: 'disc-archive', websiteUrl: 'https://kw-seven.vercel.app/', previewAnchor: 'disc-archive-preview' },
