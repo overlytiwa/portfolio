@@ -30,3 +30,5 @@ For S-Remote, use a simple typographic cover. The supplied application screensho
 Use one word for browser page titles. The homepage title is Tiwa. Do not use em dashes in website copy or communication.
 
 Project gallery covers should use the existing warm neutral paper background, not sage green. Sourcefield covers must not use the glowing graph or a centred icon. Use existing project content in considered editorial compositions.
+
+Sourcefield covers must not feature source-code snippets or code pages. Use the existing identity as composed brand artwork rather than trying to illustrate the app with code.

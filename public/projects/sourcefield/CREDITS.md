@@ -2,8 +2,10 @@
 
 The interface image is the product screenshot published on the Sourcefield website.
 
-## Coordinated gallery cover
+## Gallery cover
 
-The cover is an editorial composition of actual search.js and notebook.js source excerpts from the published Field Notes demo. Text is reproduced from those sample files; the arrangement is cover artwork, not a screenshot or a claim about the application interface. It uses the same warm neutral background as the Polaroid cover. No graph, generated visual or invented code is used. The same cover appears in the project gallery and Side Quests.
+The cover uses the original Sourcefield orbit geometry from the app icon, enlarged, angled and cropped into a dimensional brand composition. Offset vector layers and a soft shadow give the mark depth; one original orbiting node uses the orange accent. The neutral paper background matches the Polaroid cover.
 
-Sample code source: https://github.com/overlytiwa/sourcefield-web/tree/main/sample/field-notes/src
+This is identity artwork, not a depiction of the app interface. No source code, screenshot, code graph or generated image is used. The same cover is used in the project gallery and Side Quests.
+
+Original mark: Sourcefield app-icon.svg, with the license notice supplied in the Sourcefield website assets.
