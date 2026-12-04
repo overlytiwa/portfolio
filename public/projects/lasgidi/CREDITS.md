@@ -17,3 +17,7 @@ The images are used in the Lasgidi portfolio case study and displayed with respo
 - Retrieved from: https://lasgidi-blush.vercel.app/assets/tarkwa-beach.jpg
 
 [Full Lasgidi photography and film credits](https://lasgidi-blush.vercel.app/credits/)
+
+## Coordinated gallery cover
+
+The gallery cover places cropped versions of the existing Lagos skyline and Tarkwa Bay photographs on a shared sage background. Photograph crops retain the CC BY-SA licenses and attributions listed above. Original typography and arrangement complete the cover; no generated imagery is used.

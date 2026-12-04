@@ -9,3 +9,7 @@ Retrieved from https://www.derazee.com.ng/assets/osogbo-portrait.webp. This is t
 ## derazee-og.jpg
 
 Derazee Development Initiative identity artwork, retrieved unchanged from https://www.derazee.com.ng/assets/derazee-og.jpg for the portfolio project presentation. The organisation retains its identity and trademark rights.
+
+## Coordinated gallery cover
+
+The gallery cover uses a shared sage background and a circular crop of the tree from the existing derazee-og.jpg identity artwork. The original identity colours are preserved. No new logo or generated artwork is used.
