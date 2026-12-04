@@ -20,4 +20,4 @@ The images are used in the Lasgidi portfolio case study and displayed with respo
 
 ## Coordinated gallery cover
 
-The gallery cover places cropped versions of the existing Lagos skyline and Tarkwa Bay photographs on a shared sage background. Photograph crops retain the CC BY-SA licenses and attributions listed above. Original typography and arrangement complete the cover; no generated imagery is used.
+The cover places crops of the existing Lagos skyline and Tarkwa Bay photographs on a warm neutral background matching the Polaroid cover. The photograph crops retain the CC BY-SA licenses and attributions listed above. Original typography and arrangement complete the composition; no generated imagery is used.

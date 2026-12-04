@@ -28,3 +28,5 @@ Use real icons from an online icon provider, rather than emoji or text character
 For S-Remote, use a simple typographic cover. The supplied application screenshot belongs inside the project description. Do not use an AI-generated scene as its cover.
 
 Use one word for browser page titles. The homepage title is Tiwa. Do not use em dashes in website copy or communication.
+
+Project gallery covers should use the existing warm neutral paper background, not sage green. Sourcefield covers must not use the glowing graph or a centred icon. Use existing project content in considered editorial compositions.

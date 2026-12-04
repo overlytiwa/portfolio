@@ -12,4 +12,4 @@ Derazee Development Initiative identity artwork, retrieved unchanged from https:
 
 ## Coordinated gallery cover
 
-The gallery cover uses a shared sage background and a circular crop of the tree from the existing derazee-og.jpg identity artwork. The original identity colours are preserved. No new logo or generated artwork is used.
+The cover combines the original Osogbo photograph with the existing Derazee identity artwork and its published message, Changing lives, restoring hope. The neutral background matches the Polaroid cover. No new logo or generated visual is used. The photograph crop retains the CC BY-SA 4.0 attribution and license listed above.
