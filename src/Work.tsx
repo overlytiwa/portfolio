@@ -97,7 +97,6 @@ export function CardGallery({ items, heading, label, className = '', archive = f
   }, [active]);
   return <main id="main-content" tabIndex={-1} className={`work-page ${className}`}>
     <h1 className={archive ? 'gallery-heading' : 'sr-only'}>{heading}</h1>
-    {!archive && <RouteLink href="/archive" className="archive-link">Archive</RouteLink>}
     <div className="project-track" aria-label={label} ref={track} onDragStart={event => event.preventDefault()}>
       {items.map((item, index) => <RouteLink href={item.href} className="project-card" key={item.href}
         onFocus={event => {
