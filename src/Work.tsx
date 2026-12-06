@@ -1,6 +1,6 @@
 import { useContext, useEffect, useRef } from 'react';
 import { ImageSlot } from './components';
-import { projects, profile } from './content';
+import { archivedProjects, featuredProjects, profile, type Project } from './content';
 import { RouteLink } from './navigation';
 import { SceneContext, reducedMotion } from './motion';
 
@@ -16,7 +16,7 @@ export interface GalleryItem {
   tone?: string;
 }
 
-export function CardGallery({ items, heading, label, className = '' }: { items: GalleryItem[]; heading: string; label: string; className?: string }) {
+export function CardGallery({ items, heading, label, className = '', archive = false }: { items: GalleryItem[]; heading: string; label: string; className?: string; archive?: boolean }) {
   const track = useRef<HTMLDivElement>(null);
   const drag = useRef({ down: false, x: 0, start: 0, time: 0, velocity: 0, moved: false });
   const position = useRef({ current: 0, target: 0, step: 0 });
@@ -96,7 +96,8 @@ export function CardGallery({ items, heading, label, className = '' }: { items: 
     };
   }, [active]);
   return <main id="main-content" tabIndex={-1} className={`work-page ${className}`}>
-    <h1 className="sr-only">{heading}</h1>
+    <h1 className={archive ? 'gallery-heading' : 'sr-only'}>{heading}</h1>
+    {!archive && <RouteLink href="/archive" className="archive-link">Archive</RouteLink>}
     <div className="project-track" aria-label={label} ref={track} onDragStart={event => event.preventDefault()}>
       {items.map((item, index) => <RouteLink href={item.href} className="project-card" key={item.href}
         onFocus={event => {
@@ -118,8 +119,12 @@ export function CardGallery({ items, heading, label, className = '' }: { items: 
   </main>;
 }
 
-const projectCards: GalleryItem[] = projects.map(project => ({ href: `/work/${project.slug}`, title: project.title, coverImage: project.coverImage, tone: project.tone }));
+const projectCards = (projects: Project[]): GalleryItem[] => projects.map(project => ({ href: `/work/${project.slug}`, title: project.title, coverImage: project.coverImage, tone: project.tone }));
 
 export function Work() {
-  return <CardGallery items={projectCards} heading={`${profile.name}: ${profile.role} / ${profile.brand}`} label="Projects: drag or use arrow keys" />;
+  return <CardGallery items={projectCards(featuredProjects)} heading={`${profile.name}: ${profile.role} / ${profile.brand}`} label="Overly product" />;
+}
+
+export function Archive() {
+  return <CardGallery items={projectCards(archivedProjects)} heading="Archive" label="Archived projects: drag or use arrow keys" archive />;
 }

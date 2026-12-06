@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { menuLayout, menuTilePosition, clampMenuOffset, revealMenuTile, snapMenuOffset } from '../src/menuLayout.ts';
 
 for (const viewport of [390, 650, 651, 1280, 1920, 2560]) {
-  for (const count of [4, 5]) {
+  for (const count of [4, 5, 6]) {
     test(`${viewport}px / ${count} menu tiles can reach both ends and every focused card`, () => {
       const layout = menuLayout(viewport, count);
       const contentWidth = layout.gutter * 2 + layout.cardWidth + (count - 1) * layout.step;

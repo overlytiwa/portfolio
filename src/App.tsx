@@ -4,7 +4,7 @@ import { flushSync } from 'react-dom';
 import { NavigationContext, RouteLink } from './navigation';
 import { Contact } from './Contact';
 import { Arrow } from './components';
-import { Work } from './Work';
+import { Work, Archive } from './Work';
 import { About } from './About';
 import { ProjectPage } from './ProjectPage';
 import { PageSurface } from './PageSurface';
@@ -22,7 +22,7 @@ const isProject = (path: string) => projects.some(p => `/work/${p.slug}` === pat
 const researchPath = '/research';
 const researchArticlePath = '/research/001';
 const isResearchArticle = (path: string) => path === researchArticlePath;
-const basePages = ['/', '/about', researchPath, sideQuestsPath];
+const basePages = ['/', '/archive', '/about', researchPath, sideQuestsPath];
 const surfaceKey = (path: string) => sideQuestForPath(path)?.slug ?? (isResearchArticle(path) ? 'research-article' : basePages.includes(path) ? path : 'project');
 
 export default function App() {
@@ -274,8 +274,8 @@ export default function App() {
       onClickCapture={e => { if (gesture.current.moved && e.detail > 0) { e.preventDefault(); e.stopPropagation(); } }}
       onClick={e => { if (menuOpen && e.target === stage.current) closeMenu(); }}
       onPointerMove={moveMenu} onPointerUp={finishMenu} onPointerCancel={finishMenu}>
-      {[...basePages, 'research-article', ...sideQuestPages.map(quest => quest.slug), 'project'].map(key => <PageSurface key={key} surfaceRef={node => { surfaces.current[key] = node; }} pageKey={key} active={surfaceKey(path) === key} menu={menuOpen && tiles().includes(key)} busy={busy} revealing={revealing} title={sideQuestPages.find(quest => quest.slug === key)?.title ?? ( key === sideQuestsPath ? 'Side Quests' : key === 'research-article' ? 'anecdote' : key === researchPath ? 'research' : key === '/about' ? 'about' : key === '/' ? 'cases' : project?.title.toLowerCase() ?? 'case')} onSelect={() => selectPage(key === 'project' ? projectPath : key === 'research-article' ? researchArticlePath : sideQuestPages.find(quest => quest.slug === key)?.path ?? key)} onMenu={openMenu} onContact={openContact}>
-        {key === '/' ? <Work /> : key === '/about' ? <About onContact={openContact} /> : key === sideQuestsPath ? <SideQuests /> : key === 's-remote' ? <SRemoteProject /> : desktopQuests.some(quest => quest.slug === key) ? <DesktopQuestProject project={desktopQuests.find(quest => quest.slug === key)!} /> : key === researchPath ? <ResearchGallery /> : key === 'research-article' ? <Research /> : project ? <ProjectPage key={project.slug} project={project} /> : <main tabIndex={-1} className="not-found"><p className="micro">404</p><h1>Page not found.</h1><RouteLink href="/">Back to work <Arrow /></RouteLink></main>}
+      {[...basePages, 'research-article', ...sideQuestPages.map(quest => quest.slug), 'project'].map(key => <PageSurface key={key} surfaceRef={node => { surfaces.current[key] = node; }} pageKey={key} active={surfaceKey(path) === key} menu={menuOpen && tiles().includes(key)} busy={busy} revealing={revealing} title={sideQuestPages.find(quest => quest.slug === key)?.title ?? ( key === sideQuestsPath ? 'Side Quests' : key === 'research-article' ? 'anecdote' : key === researchPath ? 'research' : key === '/archive' ? 'archive' : key === '/about' ? 'about' : key === '/' ? 'overly' : project?.title.toLowerCase() ?? 'case')} onSelect={() => selectPage(key === 'project' ? projectPath : key === 'research-article' ? researchArticlePath : sideQuestPages.find(quest => quest.slug === key)?.path ?? key)} onMenu={openMenu} onContact={openContact}>
+        {key === '/' ? <Work /> : key === '/archive' ? <Archive /> : key === '/about' ? <About onContact={openContact} /> : key === sideQuestsPath ? <SideQuests /> : key === 's-remote' ? <SRemoteProject /> : desktopQuests.some(quest => quest.slug === key) ? <DesktopQuestProject project={desktopQuests.find(quest => quest.slug === key)!} /> : key === researchPath ? <ResearchGallery /> : key === 'research-article' ? <Research /> : project ? <ProjectPage key={project.slug} project={project} /> : <main tabIndex={-1} className="not-found"><p className="micro">404</p><h1>Page not found.</h1><RouteLink href="/">Back to work <Arrow /></RouteLink></main>}
       </PageSurface>)}
     </div>
     <Contact open={contactOpen} close={() => setContactOpen(false)} />

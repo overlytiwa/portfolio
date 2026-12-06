@@ -58,6 +58,8 @@ main:focus { outline: none; }
 
 /* No homepage headline or footer: only the project strip at the bottom. */
 .work-page { height: 100svh; min-height: 260px; position: relative; overflow: hidden; }
+.gallery-heading { position: absolute; top: clamp(130px, 23svh, 260px); left: var(--gutter); font-size: clamp(56px, 8vw, 130px); line-height: 1; }
+.archive-link { position: absolute; top: clamp(130px, 23svh, 260px); right: var(--gutter); z-index: 1; font-size: 18px; text-decoration: underline; text-underline-offset: 5px; }
 .project-track {
   position: absolute; bottom: var(--gutter); left: 0; width: 100%; height: calc(min(50svh, 100vw) + 32px);
   overflow: hidden; touch-action: pan-y; cursor: grab;

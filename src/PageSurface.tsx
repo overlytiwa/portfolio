@@ -23,6 +23,6 @@ export function PageSurface({ surfaceRef, pageKey, active, menu, busy, revealing
       </div></div>
     </div>
     <div className="menu-page-title" aria-hidden="true"><span>{title}</span></div>
-    <button className="menu-page-select" aria-label={pageKey === '/' ? 'View cases' : pageKey === '/about' ? 'About Tiwalope' : pageKey === '/research' ? 'View all research' : pageKey === '/side-quests' ? 'View Side Quests' : sideQuestPages.some(quest => quest.slug === pageKey) ? `Return to ${sideQuestPages.find(quest => quest.slug === pageKey)!.title}` : pageKey === 'research-article' ? 'Return to research paper' : 'Return to project'} onClick={onSelect} tabIndex={menu ? 0 : -1} aria-hidden={!menu} />
+    <button className="menu-page-select" aria-label={pageKey === '/' ? 'View product' : pageKey === '/archive' ? 'View Archive' : pageKey === '/about' ? 'About Tiwalope' : pageKey === '/research' ? 'View all research' : pageKey === '/side-quests' ? 'View Side Quests' : sideQuestPages.some(quest => quest.slug === pageKey) ? `Return to ${sideQuestPages.find(quest => quest.slug === pageKey)!.title}` : pageKey === 'research-article' ? 'Return to research paper' : 'Return to project'} onClick={onSelect} tabIndex={menu ? 0 : -1} aria-hidden={!menu} />
   </div>;
 }

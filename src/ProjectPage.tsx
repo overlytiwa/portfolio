@@ -22,7 +22,7 @@ export function ProjectPage({ project }: { project: Project }) {
         {(project.category || project.year) && <div className="project-meta micro"><span>{project.category}</span><span>{project.year}</span></div>}
         {project.description && <p className="project-description">{project.description}</p>}
         {project.caseStudy && <div className="project-actions"><a href={website} target="_blank" rel="noopener noreferrer">Open live website <Arrow /></a><a href={`#${previewAnchor}`}>Live preview <Arrow direction="right" /></a></div>}
-        <RouteLink href="/" className="back-link micro">All work <Arrow direction="left" /></RouteLink>
+        <RouteLink href={project.slug === 'overly' ? '/' : '/archive'} className="back-link micro">{project.slug === 'overly' ? 'Home' : 'Archive'} <Arrow direction="left" /></RouteLink>
       </div>
       <ImageSlot src={project.coverImage} label={`${project.title} main image`} tone={project.tone} className="project-hero-image" eager />
     </section>
