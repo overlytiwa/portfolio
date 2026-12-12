@@ -22,6 +22,35 @@ export interface DesktopQuest {
 
 export const desktopQuests: DesktopQuest[] = [
   {
+    slug: 'ciao',
+    title: 'Ciao',
+    repository: 'https://github.com/overlytiwa/Ciao',
+    intro: 'Your iPhone, on Windows',
+    summary: 'A Windows tray app for wireless iPhone screen mirroring, compatible AirPlay video, and optional mouse and keyboard control from your PC.',
+    imageLabel: 'Ciao typographic cover: Your iPhone, on Windows',
+    caption: 'An AirPlay receiver that stays ready in the system tray',
+    facts: [
+      { label: 'Platform', value: 'Windows 11 x64' },
+      { label: 'Built with', value: 'C++ · FFmpeg · Direct3D 11' },
+      { label: 'Connection', value: 'Local Wi-Fi or PC hotspot' },
+      { label: 'License', value: 'GPL-3.0-or-later' },
+    ],
+    featuresTitle: 'A place for your phone on the desktop',
+    features: [
+      { title: 'Mirror wirelessly', text: 'Choose Ciao in the iPhone’s Screen Mirroring menu. The playback window opens when you connect and keeps the phone’s proportions as it rotates.' },
+      { title: 'Play compatible video', text: 'Switch to AirPlay video mode to play supported, unprotected video from an iPhone app or a website with a reachable stream.' },
+      { title: 'Connect without a router', text: 'Start a local Wi-Fi connection from the tray menu, then join it from the iPhone. This mode needs a compatible Wi-Fi Direct adapter.' },
+      { title: 'Control from the PC', text: 'After a one-time trusted device setup, use the mouse and keyboard with a live mirror. Wireless control is available on supported iOS versions.' },
+    ],
+    workflowTitle: 'From the tray to the screen',
+    steps: [
+      { title: 'Install and connect', text: 'Install Ciao on Windows 11 and put the PC and iPhone on the same local Wi-Fi, or start Ciao’s local Wi-Fi connection.' },
+      { title: 'Choose Ciao', text: 'Open Control Center on the iPhone, tap Screen Mirroring, and select Ciao. The phone appears in a resizable desktop window.' },
+      { title: 'Keep it ready', text: 'End the session and Ciao stays in the system tray, ready for the next connection. Modes and settings are available from the tray menu.' },
+    ],
+    note: 'AirPlay video supports compatible, unprotected media. PC control requires iOS 27 or later, Developer Mode, and a one-time trusted USB setup.',
+  },
+  {
     slug: 'packrat',
     title: 'PackRat',
     repository: 'https://github.com/overlytiwa/Packrat',
