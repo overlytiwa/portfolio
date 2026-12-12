@@ -4,7 +4,7 @@
   <rect width="1000" height="1250" fill="#dce6d2"/>
   <g fill="#17221a" font-family="Arial, Helvetica, sans-serif">
     <text x="60" y="300" font-size="205" font-weight="400">Ciao</text>
-    <text x="70" y="1067" font-size="40">Your iPhone, on Windows</text>
-    <text x="70" y="1134" font-size="25">Wireless screen mirroring for your PC</text>
+    <text x="70" y="1067" font-size="40">iPhone mirroring for Windows</text>
+    <text x="70" y="1134" font-size="25">Screen mirroring and AirPlay video</text>
   </g>
 </svg>
