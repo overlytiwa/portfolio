@@ -11,6 +11,7 @@ import { PolaroidCaseStudy } from './PolaroidCaseStudy';
 import { ListeningShelfCaseStudy } from './ListeningShelfCaseStudy';
 import { DerazeeCaseStudy } from './DerazeeCaseStudy';
 import { ProductCaseStudy } from './ProductCaseStudy';
+import { CaseStudyContext } from './CaseStudyContext';
 
 export function ProjectPage({ project }: { project: Project }) {
   const website = project.websiteUrl ?? (project.caseStudy === 'miolad-hotels' ? mioladWebsite : aduneWebsite);
@@ -26,6 +27,7 @@ export function ProjectPage({ project }: { project: Project }) {
       </div>
       <ImageSlot src={project.coverImage} label={`${project.title} main image`} tone={project.tone} className="project-hero-image" eager />
     </section>
+    <CaseStudyContext project={project} />
     {project.caseStudy === 'overly' || project.caseStudy === 'sourcefield' ? <ProductCaseStudy kind={project.caseStudy} website={website} /> : project.caseStudy === 'derazee' ? <DerazeeCaseStudy website={website} /> : project.caseStudy === 'listening-shelf' ? <ListeningShelfCaseStudy website={website} /> : project.caseStudy === 'polaroid' ? <PolaroidCaseStudy website={website} /> : project.caseStudy === 'disc-archive' ? <DiscArchiveCaseStudy website={website} /> : project.caseStudy === 'lasgidi' ? <LasgidiCaseStudy website={website} /> : project.caseStudy === 'adune-home' ? <AduneCaseStudy /> : project.caseStudy === 'miolad-hotels' ? <MioladCaseStudy /> : <section className="project-detail-images" aria-label="Project gallery">{project.images.map((image, index) => <ImageSlot key={index} src={image} label={`${project.title} detail ${index + 1}`} tone={index === 0 ? 'stone' : 'sand'} />)}</section>}
   </main>;
 }

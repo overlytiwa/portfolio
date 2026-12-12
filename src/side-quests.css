@@ -1,7 +1,7 @@
 .side-quests-gallery .project-card-caption { text-transform: none; font-size: 14px; }
 .side-quests-gallery .image-slot { background: #dce6d2; }
 [data-page="/side-quests"] .menu-page-title,
-:is([data-page="s-remote"], [data-page="packrat"], [data-page="sourcefield"]) .menu-page-title { letter-spacing: 0; font-size: clamp(27px, 3.2vw, 52px); }
+:is([data-page="s-remote"], [data-page="ciao"], [data-page="packrat"], [data-page="sourcefield"]) .menu-page-title { letter-spacing: 0; font-size: clamp(27px, 3.2vw, 52px); }
 .side-quest-page { padding: 100px var(--gutter) 30px; }
 .side-quest-hero { display: grid; grid-template-columns: 57.5% 42.5%; align-items: center; min-height: calc(100svh - 130px); }
 .side-quest-hero .project-info { padding: 50px 9% 50px 0; }
@@ -21,6 +21,7 @@
 .side-quest-facts dd { margin: 0; font-size: 18px; line-height: 1.4; }
 .side-quest-section { margin-top: 150px; }
 .side-quest-section h2 { font-size: clamp(36px, 4.5vw, 70px); line-height: 1.12; max-width: 760px; }
+.side-quest-problem p { max-width: 760px; margin: 44px 0 0 28.75%; font-size: 20px; line-height: 1.55; }
 .side-quest-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 60px 9%; margin: 65px 0 0 28.75%; }
 .side-quest-page h3 { font-size: 23px; line-height: 1.25; margin-bottom: 18px; }
 .side-quest-features p, .side-quest-steps p { font-size: 18px; line-height: 1.5; max-width: 520px; }
@@ -29,10 +30,11 @@
 .side-quest-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 28px; margin-top: 140px; padding-bottom: 35px; font-size: 18px; }
 @media (max-width: 900px) {
   .side-quest-features { margin-left: 0; }
+  .side-quest-problem p { margin-left: 0; }
   .side-quest-steps { gap: 30px; }
 }
 @media (max-width: 650px) {
-  [data-page="/side-quests"] .menu-page-title, :is([data-page="s-remote"], [data-page="packrat"], [data-page="sourcefield"]) .menu-page-title { font-size: 48px; }
+  [data-page="/side-quests"] .menu-page-title, :is([data-page="s-remote"], [data-page="ciao"], [data-page="packrat"], [data-page="sourcefield"]) .menu-page-title { font-size: 48px; }
   .side-quest-page { padding-top: 100px; }
   .side-quest-hero { grid-template-columns: 1fr; gap: 50px; }
   .side-quest-hero .project-info { padding: 0; }

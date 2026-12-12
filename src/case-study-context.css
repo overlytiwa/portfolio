@@ -1,0 +1,10 @@
+.case-context { padding: 110px var(--gutter) 30px; }
+.case-context section + section { margin-top: 115px; }
+.case-context h2 { margin: 18px 0 38px; font-size: clamp(36px, 4.5vw, 70px); line-height: 1.1; }
+.case-context p { max-width: 760px; font-size: 18px; line-height: 1.6; }
+.case-context-problem p, .case-context-result p { margin-left: 29%; }
+.case-context-result p + p { margin-top: 20px; }
+.case-context-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.case-context-grid h3 { font-size: 22px; line-height: 1.25; margin-bottom: 16px; }
+@media (max-width: 900px) { .case-context-problem p, .case-context-result p { margin-left: 0; } }
+@media (max-width: 650px) { .case-context { padding-top: 80px; } .case-context section + section { margin-top: 75px; } .case-context-grid { grid-template-columns: 1fr; gap: 30px; } }

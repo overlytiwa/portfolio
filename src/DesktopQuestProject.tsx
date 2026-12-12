@@ -22,6 +22,11 @@ export function DesktopQuestProject({ project }: { project: DesktopQuest }) {
 
     <dl className="side-quest-facts">{project.facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl>
 
+    <section className="side-quest-section side-quest-problem" aria-labelledby={`${project.slug}-problem`}>
+      <h2 id={`${project.slug}-problem`}>Problem</h2>
+      <p>{project.problem}</p>
+    </section>
+
     <section className="side-quest-section" aria-labelledby={`${project.slug}-features`}>
       <h2 id={`${project.slug}-features`}>{project.featuresTitle}</h2>
       <div className="side-quest-features">{project.features.map(feature => <article key={feature.title}><h3>{feature.title}</h3><p>{feature.text}</p></article>)}</div>
@@ -30,7 +35,12 @@ export function DesktopQuestProject({ project }: { project: DesktopQuest }) {
     <section className="side-quest-section" aria-labelledby={`${project.slug}-workflow`}>
       <h2 id={`${project.slug}-workflow`}>{project.workflowTitle}</h2>
       <div className="side-quest-steps">{project.steps.map(step => <article key={step.title}><h3>{step.title}</h3><p>{step.text}</p></article>)}</div>
-      <p className="side-quest-requirements">{project.note}</p>
+    </section>
+
+    <section className="side-quest-section side-quest-problem" aria-labelledby={`${project.slug}-result`}>
+      <h2 id={`${project.slug}-result`}>Result and scope</h2>
+      <p>{project.result}</p>
+      <p>{project.note}</p>
     </section>
 
     <footer className="side-quest-footer"><a href={project.repository} target="_blank" rel="noopener noreferrer">Explore {project.title} on GitHub</a><RouteLink href={sideQuestsPath}>Back to Side Quests</RouteLink></footer>
