@@ -12,6 +12,7 @@ import { ListeningShelfCaseStudy } from './ListeningShelfCaseStudy';
 import { DerazeeCaseStudy } from './DerazeeCaseStudy';
 import { ProductCaseStudy } from './ProductCaseStudy';
 import { CaseStudyContext } from './CaseStudyContext';
+import { CottonCopyCaseStudy } from './CottonCopyCaseStudy';
 
 export function ProjectPage({ project }: { project: Project }) {
   const cottoncopy = project.slug === 'cottoncopy';
@@ -29,10 +30,6 @@ export function ProjectPage({ project }: { project: Project }) {
       <ImageSlot src={project.coverImage} label={`${project.title} main image`} tone={project.tone} className="project-hero-image" eager />
     </section>
     <CaseStudyContext project={project} />
-    {project.caseStudy === 'overly' || project.caseStudy === 'sourcefield' ? <ProductCaseStudy kind={project.caseStudy} website={website} /> : project.caseStudy === 'derazee' ? <DerazeeCaseStudy website={website} /> : project.caseStudy === 'listening-shelf' ? <ListeningShelfCaseStudy website={website} /> : project.caseStudy === 'polaroid' ? <PolaroidCaseStudy website={website} /> : project.caseStudy === 'disc-archive' ? <DiscArchiveCaseStudy website={website} /> : project.caseStudy === 'lasgidi' ? <LasgidiCaseStudy website={website} /> : project.caseStudy === 'adune-home' ? <AduneCaseStudy /> : project.caseStudy === 'miolad-hotels' ? <MioladCaseStudy /> : <section className="project-detail-images" aria-label="Project gallery">{project.images.map((image, index) => <ImageSlot key={index} src={image} label={project.imageLabels?.[index] ?? `${project.title} detail ${index + 1}`} tone={index === 0 ? 'stone' : 'sand'} />)}</section>}
-    {cottoncopy && <p className="project-photo-credits">
-      Sample photos by Elkágyé (<a href="https://commons.wikimedia.org/wiki/File:Sweater_knitted_on_V-bed_flat_machine.jpg">sweater</a>) and Manda.L.Isch (<a href="https://commons.wikimedia.org/wiki/File:Denimjeans2.JPG">jeans</a>).
-      {' '}The photos were cut out, resized, and outlined. The adaptations are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
-    </p>}
+    {cottoncopy ? <CottonCopyCaseStudy project={project} /> : project.caseStudy === 'overly' || project.caseStudy === 'sourcefield' ? <ProductCaseStudy kind={project.caseStudy} website={website} /> : project.caseStudy === 'derazee' ? <DerazeeCaseStudy website={website} /> : project.caseStudy === 'listening-shelf' ? <ListeningShelfCaseStudy website={website} /> : project.caseStudy === 'polaroid' ? <PolaroidCaseStudy website={website} /> : project.caseStudy === 'disc-archive' ? <DiscArchiveCaseStudy website={website} /> : project.caseStudy === 'lasgidi' ? <LasgidiCaseStudy website={website} /> : project.caseStudy === 'adune-home' ? <AduneCaseStudy /> : project.caseStudy === 'miolad-hotels' ? <MioladCaseStudy /> : <section className="project-detail-images" aria-label="Project gallery">{project.images.map((image, index) => <ImageSlot key={index} src={image} label={project.imageLabels?.[index] ?? `${project.title} detail ${index + 1}`} tone={index === 0 ? 'stone' : 'sand'} />)}</section>}
   </main>;
 }
