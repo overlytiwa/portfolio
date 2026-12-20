@@ -121,7 +121,7 @@ export function CardGallery({ items, heading, label, className = '', archive = f
 const projectCards = (projects: Project[]): GalleryItem[] => projects.map(project => ({ href: `/work/${project.slug}`, title: project.title, coverImage: project.coverImage, tone: project.tone }));
 
 export function Work() {
-  return <CardGallery items={projectCards(featuredProjects)} heading={`${profile.name}: ${profile.role} / ${profile.brand}`} label="Overly product" />;
+  return <CardGallery items={projectCards(featuredProjects)} heading={`${profile.name}: ${profile.role} / ${profile.brand}`} label="Featured projects" />;
 }
 
 export function Archive() {

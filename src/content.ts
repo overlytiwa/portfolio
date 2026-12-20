@@ -28,6 +28,8 @@ export interface Project {
   description: string;
   coverImage: string;
   images: [string, string];
+  imageLabels?: [string, string];
+  featured?: boolean;
   tone: 'sand' | 'stone' | 'sage';
   caseStudy?: 'adune-home' | 'miolad-hotels' | 'lasgidi' | 'disc-archive' | 'polaroid' | 'listening-shelf' | 'derazee' | 'overly' | 'sourcefield';
   websiteUrl?: string;
@@ -35,7 +37,19 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  { slug: 'overly', title: 'Overly', category: 'Product design / Web development', year: '2026', description: 'A short-link workspace with editable destinations, link controls, and redirect reporting. Built with Angular and Cloudflare.', coverImage: '/projects/overly/cover.svg', images: ['', ''], tone: 'sand', caseStudy: 'overly', websiteUrl: 'https://overly.cc/', previewAnchor: 'overly-preview' },
+  { slug: 'overly', title: 'Overly', featured: true, category: 'Product design / Web development', year: '2026', description: 'A short-link workspace with editable destinations, link controls, and redirect reporting. Built with Angular and Cloudflare.', coverImage: '/projects/overly/cover.svg', images: ['', ''], tone: 'sand', caseStudy: 'overly', websiteUrl: 'https://overly.cc/', previewAnchor: 'overly-preview' },
+  {
+    slug: 'cottoncopy',
+    title: 'CottonCopy',
+    featured: true,
+    category: 'Mobile app / Product design',
+    year: '2026',
+    description: 'A mobile closet for photographing clothes, building outfits, and tracking what you wear. Photo cutouts run on your device.',
+    coverImage: '/projects/cottoncopy/cover.webp',
+    images: ['/projects/cottoncopy/closet.webp', '/projects/cottoncopy/outfit.webp'],
+    imageLabels: ['CottonCopy closet with a sweater and jeans filed by category', 'A saved outfit with its wear history and Wear today button'],
+    tone: 'sand',
+  },
   { slug: 'sourcefield', title: 'Sourcefield', category: 'Desktop app / Interactive development', year: '2026', description: 'A desktop code-map tool and companion website with an interactive sample, documentation, and platform-specific downloads.', coverImage: '/projects/sourcefield/cover.svg', images: ['', ''], tone: 'stone', caseStudy: 'sourcefield', websiteUrl: 'https://sourcefield-web.vercel.app/', previewAnchor: 'sourcefield-preview' },
   { slug: 'derazee', title: 'Derazee', category: 'Web design / Front-end development', year: '2026', description: 'A responsive website for an Osogbo nonprofit, presenting its programs and contact routes for donations, volunteering, and partnerships.', coverImage: '/projects/derazee/cover.svg', images: ['', ''], tone: 'sage', caseStudy: 'derazee', websiteUrl: 'https://www.derazee.com.ng/', previewAnchor: 'derazee-preview' },
   { slug: 'lasgidi', title: 'Lasgidi', category: 'Web design / Front-end development', year: '2026', description: 'A visual Lagos guide with destination pages, season views, architecture, and responsive navigation.', coverImage: '/projects/lasgidi/cover.svg', images: ['', ''], tone: 'stone', caseStudy: 'lasgidi', websiteUrl: 'https://lasgidi-blush.vercel.app/', previewAnchor: 'lasgidi-preview' },
@@ -44,5 +58,5 @@ export const projects: Project[] = [
   { slug: 'listening-shelf', title: 'The Listening Shelf', category: 'Creative development / Interactive web', year: '2026', description: 'A personal collection of 37 albums and EPs presented as an interactive shelf of sleeves with album details and listening links.', coverImage: '/projects/listening-shelf/cover.webp', images: ['', ''], tone: 'sand', caseStudy: 'listening-shelf', websiteUrl: 'https://the-listening-shelf.vercel.app/', previewAnchor: 'listening-shelf-preview' },
 ];
 
-export const featuredProjects = projects.filter(project => project.slug === 'overly');
-export const archivedProjects = projects.filter(project => project.slug !== 'overly');
+export const featuredProjects = projects.filter(project => project.featured);
+export const archivedProjects = projects.filter(project => !project.featured);

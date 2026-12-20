@@ -102,6 +102,11 @@ main:focus { outline: none; }
 .project-hero-image { min-height: calc(100svh - 76px); }
 .project-detail-images { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 100px; }
 .project-detail-images .image-slot { aspect-ratio: 5 / 4; }
+.project-page--cottoncopy .project-detail-images { max-width: 920px; }
+.project-page--cottoncopy .project-detail-images .image-slot { aspect-ratio: 390 / 844; }
+.project-photo-credits { max-width: 64ch; margin: 24px 0; font-size: 14px; line-height: 1.5; }
+.project-photo-credits a { text-decoration: underline; text-underline-offset: 2px; }
+
 
 dialog { color: var(--ink); border: 0; padding: 0; }
 dialog::backdrop { background: rgb(17 17 17 / calc(var(--shade, 1) * .55)); }
