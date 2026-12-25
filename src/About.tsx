@@ -8,7 +8,11 @@ export function About({ onContact }: { onContact: () => void }) {
     <section className="about-grid" aria-label="About Tiwalope">
       <div className="about-portrait"><ImageSlot src={profile.portrait} label="Portrait of Ogundiji Tiwalope" tone="stone" eager /></div>
       <div className="about-copy">
-        <section className="about-block"><Reveal as="h2">About me</Reveal><Reveal as="p">{profile.bio}</Reveal></section>
+        <section className="about-block">
+          <Reveal as="h2">About me</Reveal>
+          <Reveal as="p">{profile.bio}</Reveal>
+          <a className="about-github" href={profile.githubUrl}>GitHub</a>
+        </section>
         <section className="about-block"><Reveal as="h2">Philosophy</Reveal><Reveal as="p">{profile.philosophy}</Reveal></section>
         <section className="about-block services"><Reveal as="h2">What I do</Reveal><ol>{profile.services.map((service, index) => <li key={service}><span>0{index + 1}.</span>{service}</li>)}</ol></section>
         <section className="about-block"><Reveal as="h2">Global network</Reveal><Reveal as="p">{profile.network}</Reveal><button className="network-link" onClick={onContact}>Reach out</button></section>

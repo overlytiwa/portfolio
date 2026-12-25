@@ -6,6 +6,7 @@ export const profile = {
   brand: 'Overly',
   role: 'Front End Developer',
   email: 'tiwaogundiji@gmail.com',
+  githubUrl: 'https://github.com/overlytiwa',
   location: 'Lagos, Nigeria',
   timeZone: 'Africa/Lagos',
   bio: 'I’m a Nigerian front end developer and creative based in Lagos, working globally. With a background in computer science, I approach design beyond aesthetics. Form follows meaning.',
